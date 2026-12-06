@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "category": "Education",
+    "question": "How can I improve my study habits and retain information better?",
+    "answer": "Use active recall and spaced repetition instead of passive rereading. Break study sessions into 25 to 50 minute focused blocks with short breaks, teach concepts aloud in your own words, and test yourself regularly with practice questions."
+  },
+  {
+    "id": 2,
+    "category": "Education",
+    "question": "What is the Pomodoro Technique for studying?",
+    "answer": "The Pomodoro Technique is a time-management method where you work with full focus for 25 minutes, then take a 5-minute break. After completing four cycles, you take a longer 15 to 30 minute break to recharge and prevent mental fatigue."
+  },
+  {
+    "id": 3,
+    "category": "Education",
+    "question": "What is the difference between online learning and traditional classroom education?",
+    "answer": "Traditional classrooms offer structured schedules, in-person peer collaboration, and direct faculty interaction. Online learning provides flexible pacing, location independence, and recorded materials that can be rewatched anytime, though it requires stronger self-discipline."
+  },
+  {
+    "id": 4,
+    "category": "Education",
+    "question": "How do I prepare effectively for competitive exams?",
+    "answer": "Start by mapping the official syllabus and past exam papers to understand high-weightage topics. Build a realistic weekly schedule, practice timed mock tests regularly, analyze every mistake in an error log, and prioritize consistent revision over cramming."
+  },
+  {
+    "id": 5,
+    "category": "Education",
+    "question": "Why is project-based learning important for students?",
+    "answer": "Project-based learning bridges theory and practice by requiring students to solve real-world problems. It strengthens critical thinking, debugging, collaboration, and communication skills while producing tangible portfolio work."
+  },
+  {
+    "id": 6,
+    "category": "Education",
+    "question": "What is STEM education and why does it matter?",
+    "answer": "STEM stands for Science, Technology, Engineering, and Mathematics. It integrates these disciplines through hands-on inquiry and problem-solving, equipping students with analytical and technical skills needed for modern innovation and research careers."
+  },
+  {
+    "id": 7,
+    "category": "College",
+    "question": "How do I apply for college scholarships and financial aid?",
+    "answer": "Begin by checking your university's financial aid portal, government grant programs, and merit-based external foundations. Prepare transcripts, recommendation letters, and a clear personal statement early, and track every submission deadline carefully."
+  },
+  {
+    "id": 8,
+    "category": "College",
+    "question": "How is GPA calculated in college?",
+    "answer": "Grade Point Average (GPA) is calculated by converting each course grade into points (commonly on a 4.0 or 10.0 scale), multiplying by the course's credit hours, summing those quality points, and dividing by the total credit hours attempted."
+  },
+  {
+    "id": 9,
+    "category": "College",
+    "question": "How can college students find internships in their field?",
+    "answer": "Build 2 to 3 solid portfolio projects, tailor a concise one-page resume, and apply through your college placement cell, LinkedIn, GitHub communities, and company career portals. Reaching out politely to alumni and mentors also opens strong referrals."
+  },
+  {
+    "id": 10,
+    "category": "College",
+    "question": "What should I include in a college resume with no prior work experience?",
+    "answer": "Highlight your degree, expected graduation date, relevant coursework, academic or personal projects with measurable outcomes, technical skills, hackathon participation, student club leadership, and any certifications or volunteer work."
+  },
+  {
+    "id": 11,
+    "category": "College",
+    "question": "How can I manage time between college classes, assignments, and exams?",
+    "answer": "Keep a single digital calendar with every class, lab, and assignment deadline entered at the start of the semester. Block dedicated weekly review hours, start major projects at least two weeks early, and protect consistent sleep hours."
+  },
+  {
+    "id": 12,
+    "category": "College",
+    "question": "What is the purpose of academic internships during undergraduate studies?",
+    "answer": "Internships expose students to real industry workflows, production codebases, and team collaboration before graduation. They help clarify career interests, build professional networks, and significantly improve full-time job placement prospects."
+  },
+  {
+    "id": 13,
+    "category": "Technology",
+    "question": "What is cloud computing and how does it work?",
+    "answer": "Cloud computing delivers computing resources—such as servers, storage, databases, networking, and software—over the internet on demand. Instead of owning physical hardware, users rent scalable infrastructure from providers like Google Cloud, AWS, or Azure."
+  },
+  {
+    "id": 14,
+    "category": "Technology",
+    "question": "What is an API and why do modern applications use it?",
+    "answer": "An API (Application Programming Interface) is a defined set of rules and endpoints that lets two software systems communicate cleanly. Modern apps use REST or GraphQL APIs to connect frontends with backend databases, payment gateways, and external services."
+  },
+  {
+    "id": 15,
+    "category": "Technology",
+    "question": "What is the difference between HTTP and HTTPS?",
+    "answer": "HTTP transfers web data in plain text, making it vulnerable to interception. HTTPS adds TLS/SSL encryption on top of HTTP, ensuring that data exchanged between a user's browser and the server remains private, authentic, and tamper-resistant."
+  },
+  {
+    "id": 16,
+    "category": "Technology",
+    "question": "What is cybersecurity and how can I stay safe online?",
+    "answer": "Cybersecurity is the practice of protecting systems, networks, and personal data from unauthorized access or attacks. Stay safe by using unique passwords with a password manager, enabling two-factor authentication, keeping software updated, and verifying suspicious links."
+  },
+  {
+    "id": 17,
+    "category": "Technology",
+    "question": "What is the Internet of Things (IoT)?",
+    "answer": "The Internet of Things refers to physical devices—like smart thermostats, wearables, industrial sensors, and connected vehicles—embedded with sensors and software that collect and exchange data over the internet for automation and monitoring."
+  },
+  {
+    "id": 18,
+    "category": "Technology",
+    "question": "What is the difference between frontend and backend web development?",
+    "answer": "Frontend development focuses on everything users see and interact with in the browser using HTML, CSS, JavaScript, and frameworks like React. Backend development handles server logic, databases, authentication, and APIs using tools like Python Flask, Node.js, or PostgreSQL."
+  },
+  {
+    "id": 19,
+    "category": "Artificial Intelligence",
+    "question": "What is Artificial Intelligence (AI)?",
+    "answer": "Artificial Intelligence is a branch of computer science focused on creating systems capable of performing tasks that typically require human intelligence, such as understanding language, recognizing patterns, reasoning, learning from data, and making decisions."
+  },
+  {
+    "id": 20,
+    "category": "Artificial Intelligence",
+    "question": "What is the difference between Artificial Intelligence, Machine Learning, and Deep Learning?",
+    "answer": "Artificial Intelligence is the broad field of intelligent machines. Machine Learning is a subset of AI where algorithms learn patterns directly from data without explicit rules. Deep Learning is a specialized subset of ML that uses multi-layered neural networks to model complex data like images and speech."
+  },
+  {
+    "id": 21,
+    "category": "Artificial Intelligence",
+    "question": "What is Natural Language Processing (NLP)?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to read, clean, analyze, understand, and generate human language. Common applications include FAQ chatbots, sentiment analysis, machine translation, and document search."
+  },
+  {
+    "id": 22,
+    "category": "Artificial Intelligence",
+    "question": "How does TF-IDF work in Natural Language Processing?",
+    "answer": "TF-IDF stands for Term Frequency–Inverse Document Frequency. It converts text into numerical vectors by rewarding words that appear frequently in a specific document (high TF) while down-weighting common words that appear across many documents (low IDF), highlighting the most informative terms."
+  },
+  {
+    "id": 23,
+    "category": "Artificial Intelligence",
+    "question": "What is Cosine Similarity and how is it used in FAQ chatbots?",
+    "answer": "Cosine Similarity measures the cosine of the angle between two non-zero vectors, producing a score between 0 and 1 for TF-IDF text vectors. In an FAQ chatbot, it compares the user's question vector against every stored FAQ vector to find the closest semantic match regardless of sentence length."
+  },
+  {
+    "id": 24,
+    "category": "Artificial Intelligence",
+    "question": "What is overfitting in machine learning and how can you prevent it?",
+    "answer": "Overfitting happens when a model memorizes noise in its training data and performs poorly on unseen test data. You can prevent it using cross-validation, regularization (L1/L2), dropout in neural networks, simpler model architectures, or collecting more diverse training data."
+  },
+  {
+    "id": 25,
+    "category": "Programming",
+    "question": "Why is Python so popular for Artificial Intelligence and data science?",
+    "answer": "Python combines clean, readable syntax with a mature scientific ecosystem including NLTK, Scikit-learn, NumPy, Pandas, PyTorch, and TensorFlow. This allows engineers to prototype and deploy NLP and machine learning pipelines rapidly."
+  },
+  {
+    "id": 26,
+    "category": "Programming",
+    "question": "What is Flask in Python?",
+    "answer": "Flask is a lightweight, flexible Python web micro-framework used to build web applications and REST APIs. It gives developers full control over routing, request handling, and middleware without imposing heavy boilerplate."
+  },
+  {
+    "id": 27,
+    "category": "Programming",
+    "question": "What is TypeScript and why use it with React?",
+    "answer": "TypeScript is a strongly typed superset of JavaScript that compiles to standard JavaScript. When paired with React, it catches prop mismatches, null errors, and API payload bugs during development rather than at runtime."
+  },
+  {
+    "id": 28,
+    "category": "Programming",
+    "question": "What is Git and why is version control essential?",
+    "answer": "Git is a distributed version control system that tracks every change made to source code over time. It lets developers branch safely for new features, roll back broken commits, review changes, and collaborate across teams without overwriting each other's work."
+  },
+  {
+    "id": 29,
+    "category": "Programming",
+    "question": "What is the difference between a list and a tuple in Python?",
+    "answer": "A Python list is mutable, meaning you can add, remove, or modify elements after creation using square brackets []. A tuple is immutable—once created with parentheses (), its elements cannot be changed, making tuples slightly faster and safe as dictionary keys."
+  },
+  {
+    "id": 30,
+    "category": "Programming",
+    "question": "What is Big O notation in algorithms?",
+    "answer": "Big O notation describes the upper bound of an algorithm's time or space complexity as the input size grows. For example, O(1) is constant time, O(log n) is logarithmic like binary search, and O(n) scales linearly with input size."
+  },
+  {
+    "id": 31,
+    "category": "General Knowledge",
+    "question": "Who is considered the father of theoretical computer science and AI?",
+    "answer": "Alan Turing is widely regarded as the father of theoretical computer science and artificial intelligence. He formalized computation with the Turing machine, helped break the Enigma code, and proposed the Turing Test to evaluate machine intelligence."
+  },
+  {
+    "id": 32,
+    "category": "General Knowledge",
+    "question": "What is the difference between weather and climate?",
+    "answer": "Weather describes short-term atmospheric conditions—such as temperature, rain, and wind—over hours or days in a specific place. Climate refers to the long-term average pattern of weather in a region measured over 30 years or more."
+  },
+  {
+    "id": 33,
+    "category": "General Knowledge",
+    "question": "Why is the sky blue during the day?",
+    "answer": "Sunlight contains all colors of the visible spectrum, and blue light travels in shorter, smaller waves than red light. As sunlight enters Earth's atmosphere, gas molecules scatter shorter blue wavelengths much more strongly in every direction—a phenomenon called Rayleigh scattering."
+  },
+  {
+    "id": 34,
+    "category": "General Knowledge",
+    "question": "How many time zones are there in the world?",
+    "answer": "Earth is divided into 24 primary longitudinal time zones, each roughly 15 degrees of longitude wide corresponding to one hour of rotation. In practice, because some countries use 30-minute or 45-minute offsets and UTC+13/+14 zones, there are 38 local UTC offsets in active use."
+  },
+  {
+    "id": 35,
+    "category": "General Knowledge",
+    "question": "What is the speed of light in a vacuum?",
+    "answer": "The speed of light in a vacuum is exactly 299,792,458 meters per second (approximately 300,000 kilometers per second or 186,282 miles per second). In physics, it is denoted by the symbol c and represents the universal cosmic speed limit."
+  },
+  {
+    "id": 36,
+    "category": "General Knowledge",
+    "question": "How does photosynthesis work in plants?",
+    "answer": "Photosynthesis is the process by which green plants, algae, and some bacteria convert sunlight, water, and carbon dioxide into glucose (chemical energy) and oxygen. It takes place inside chloroplasts using the green pigment chlorophyll."
+  }
+]

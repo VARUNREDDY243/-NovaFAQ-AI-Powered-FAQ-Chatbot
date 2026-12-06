@@ -1,0 +1,6 @@
+{
+  "name": "NovaFAQ — AI-Powered FAQ Chatbot",
+  "description": "An NLP-powered FAQ chatbot using TF-IDF vectorization and Cosine Similarity across Education, College, Technology, AI, Programming, and General Knowledge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

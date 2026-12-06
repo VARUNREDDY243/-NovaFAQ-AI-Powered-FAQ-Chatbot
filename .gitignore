@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+backend/admin_credentials.json
+backend/analytics.json
+backend/chatbot.db
+backend/chatbot.db-shm
+backend/chatbot.db-wal
+backend/__pycache__/
+backend/venv/
